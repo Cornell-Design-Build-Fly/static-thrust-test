@@ -6,7 +6,7 @@ You only need to do **Setup** and **Calibration** once. Start at **Test** for ea
 
 1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
 2. Under **Tools → Manage Libraries**, install:
-   - `Q2HX711`
+   - `Queuetue HX711`
    - `RPM` (by Tyler Barnes)
 3. Install [Python](https://www.python.org/downloads/), then run:
    ```
