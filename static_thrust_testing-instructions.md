@@ -12,7 +12,7 @@ You only need to do **Setup** and **Calibration** once. Start at **Test** for ea
    ```
    python -m pip install pyserial
    ```
-4. Open `static_thrust_testing-code.ino`, select **Board: Arduino Uno** and the Uno's COM port, then upload.
+4. Open `static_thrust_testing-code.ino`, select **Board: Arduino Uno** and the Uno's COM port, then upload. 
 
 ## Calibration
 
